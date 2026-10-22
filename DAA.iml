@@ -15,6 +15,8 @@
       <sourceFolder url="file://$MODULE_DIR$/week4/Palindrome Linked List" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/week4/Remove Duplicates from Sorted List" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/week4/Remove Linked List Elements" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/week5/Sort List" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/week5/Sort an Array" isTestSource="false" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
