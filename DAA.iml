@@ -17,6 +17,16 @@
       <sourceFolder url="file://$MODULE_DIR$/week4/Remove Linked List Elements" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/week5/Sort List" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/week5/Sort an Array" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/week6/ Binary Tree Paths" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/week6/Binary Tree Inorder Traversal" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/week6/Binary Tree Postorder Traversal" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/week6/Binary Tree Preorder Traversal" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/week6/Invert Binary Tree" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/week6/Maximum Depth of Binary Tree" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/week6/Merge Two Binary Trees" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/week6/Minimum Depth of Binary Tree" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/week6/Path Sum" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/week6/Sum of Left Leaves" isTestSource="false" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
