@@ -27,6 +27,9 @@
       <sourceFolder url="file://$MODULE_DIR$/week6/Minimum Depth of Binary Tree" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/week6/Path Sum" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/week6/Sum of Left Leaves" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/week8/Convert Sorted Array to Binary Search Tree" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/week8/Range Sum of BST" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/week8/Search in a Binary Search Tree" isTestSource="false" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
